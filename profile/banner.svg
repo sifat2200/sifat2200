@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Md. Shefatullah Bin Sadik, CSE undergraduate building AI/ML and software projects">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0f1b2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1e2a3f" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <g fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5">
+    <path d="M930 70 L1010 110 L1090 80 L1150 140 L1060 190 L980 170 Z"/>
+    <path d="M1010 110 L1060 190 M1090 80 L1060 190 M930 70 L980 170"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="930" cy="70" r="5"/><circle cx="1010" cy="110" r="6"/><circle cx="1090" cy="80" r="5"/>
+    <circle cx="1150" cy="140" r="5"/><circle cx="1060" cy="190" r="6"/><circle cx="980" cy="170" r="5"/>
+  </g>
+  <rect x="64" y="62" width="64" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="122" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Md. Shefatullah Bin Sadik</text>
+  <text x="64" y="164" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">CSE Undergraduate · North South University</text>
+  <text x="64" y="202" fill="#8b9bb4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19">Building intelligent applications with AI/ML, LLMs and practical software engineering</text>
+</svg>
