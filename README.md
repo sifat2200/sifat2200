@@ -22,7 +22,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sifat2200&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/sifat2200?label=Followers&style=for-the-badge&color=22d3ee" alt="GitHub followers" />
+  <img src="https://img.shields.io/badge/Open%20to-Internships-22d3ee?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to internships" />
   <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-006A4E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Dhaka, Bangladesh" />
 </p>
 
