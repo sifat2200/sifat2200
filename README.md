@@ -117,14 +117,6 @@ Most of my time goes into **machine learning, large language models and retrieva
 
 ---
 
-## Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sifat2200&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies for sifat2200" />
-</div>
-
----
-
 ## Tech Stack
 
 ### AI and Machine Learning
@@ -190,12 +182,6 @@ Most of my time goes into **machine learning, large language models and retrieva
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=sifat2200&theme=tokyonight&hide_border=true&card_width=500" alt="GitHub contribution streak" />
 </div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sifat2200&theme=tokyo-night&hide_border=true&area=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sifat2200&theme=minimal&hide_border=true&area=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sifat2200&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
-</picture>
 
 ---
 
