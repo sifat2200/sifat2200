@@ -2,7 +2,7 @@ name: Update profile cards
 
 on:
   push:
-    branches: [main]
+    branches: [main, redesign]
     paths: [README.md, .github/workflows/profile-cards.yml]
   schedule:
     - cron: "17 3 * * *"   # daily at 03:17 UTC
@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-cards
+  group: profile-cards-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -25,7 +25,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=38bdf8&icon_color=22d3ee&text_color=c9d1d9&custom_title=GitHub Stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -33,8 +33,56 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css&size_weight=0.5&count_weight=0.5&theme=tokyonight&hide_border=true
           path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card estatepilot-ai
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=estatepilot-ai&theme=tokyonight&hide_border=true
+          path: profile/pin-estatepilot-ai.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card Med_Help_Chatbot
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Med_Help_Chatbot&theme=tokyonight&hide_border=true
+          path: profile/pin-med_help_chatbot.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card khala-lagbe
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=khala-lagbe&theme=tokyonight&hide_border=true
+          path: profile/pin-khala-lagbe.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card PCOS-Detection-and-Suggestion-System
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=PCOS-Detection-and-Suggestion-System&theme=tokyonight&hide_border=true
+          path: profile/pin-pcos-detection-and-suggestion-system.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card adaptive-city-routing
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=adaptive-city-routing&theme=tokyonight&hide_border=true
+          path: profile/pin-adaptive-city-routing.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card PCOSense
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=PCOSense&theme=tokyonight&hide_border=true
+          path: profile/pin-pcosense.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Contribution snake
