@@ -16,7 +16,7 @@
     </a>
   </h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=CSE+Undergraduate+%40+North+South+University;AI+%2F+ML+%C2%B7+LLMs+%C2%B7+RAG;Full-Stack+Developer+(Python+%C2%B7+FastAPI+%C2%B7+Next.js);Building+products+for+Bangladesh;Open+to+internships+and+collaborations" alt="CSE Undergraduate, AI/ML, LLMs, RAG, Full-Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=CSE+Undergraduate+%40+North+South+University;ML+Research%3A+PCOS+Detection+with+NiWo+%2B+LLMs;AI+%2F+ML+%C2%B7+LLMs+%C2%B7+RAG;Full-Stack+Developer+(Python+%C2%B7+FastAPI+%C2%B7+Next.js);Building+products+for+Bangladesh;Open+to+internships+and+collaborations" alt="CSE Undergraduate, AI/ML, LLMs, RAG, Full-Stack Developer" />
 
 </div>
 
@@ -34,75 +34,107 @@ I'm a **Computer Science and Engineering undergraduate at North South University
 
 Most of my time goes into **machine learning, large language models and retrieval-augmented generation (RAG)**, and into turning ideas into full products with **Python, FastAPI, Next.js and PostgreSQL**. I especially like building technology that works in **Bangla and English** and solves everyday problems in Bangladesh.
 
+- 🔬 &nbsp;Researching **PCOS detection on imbalanced medical data** with NLP encoders, LLMs and explainable AI
 - 🧠 &nbsp;Exploring **LLMs, RAG, NLP and machine learning**
 - 🛠️ &nbsp;Building **full-stack AI products** end to end
 - 🤝 &nbsp;Open to **internships**, **AI/ML and software engineering roles**, and **collaborations**
 
 ---
 
-## Featured Project — EstatePilot AI
+## Featured Research — PCOS Detection & Suggestion System
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python_3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/sifat2200/estatepilot-ai)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/sifat2200/estatepilot-ai)
-[![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/sifat2200/estatepilot-ai)
-[![pgvector](https://img.shields.io/badge/Postgres_+_pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/sifat2200/estatepilot-ai)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System)
+[![SHAP](https://img.shields.io/badge/Explainable_AI-SHAP-0d1117?style=for-the-badge)](https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System)
 
 </div>
 
-**[EstatePilot AI](https://github.com/sifat2200/estatepilot-ai)** is an **AI sales assistant and multi-tenant CRM for real-estate companies in Bangladesh**. It answers customers on the website, WhatsApp and Messenger in **Bangla, English or a mix of both**, understands budgets in lakh and crore, recommends only verified listings, and answers from the company's own brochures with sources.
+**[PCOS Detection & Suggestion System](https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System)** is my CSE445 machine-learning research project at North South University, built in a group of three. It studies **Polycystic Ovary Syndrome (PCOS) classification on a large, heavily imbalanced dataset of 120,000 patient records**, and implements **NiWo**, an interpretable augmentation framework that uses NLP encoders and LLMs to decide how many synthetic minority-class samples to generate and where.
+
+I then turned the research into **[PCOSense](https://github.com/sifat2200/PCOSense)**, a full-stack web app that serves the model through a FastAPI backend with single and batch (CSV) screening.
 
 <div align="center">
 
 | What's inside | |
 |:---|:---|
-| **AI receptionist** | Bangla/English chat, requirement extraction, guardrails against invented prices |
-| **RAG knowledge base** | PDF/TXT/MD upload, embeddings, vector search with sources |
-| **Lead CRM** | Pipeline, scoring, site visits, follow-ups, analytics |
-| **Multi-tenant SaaS** | Row Level Security on every table, roles, plan limits |
-| **11 automations** | n8n workflows over an HMAC-signed API |
-| **Tested** | pytest, Vitest and Playwright suites with GitHub Actions CI |
+| **Data pipeline** | Cleaning, encoding, scaling, outlier and signal audits, class-imbalance analysis |
+| **NLP encoders** | BERT, MiniLM and ClinicalBERT patient representations |
+| **LLMs** | FLAN-T5, Qwen 2.5 and SmolLM2 for augmentation and advice |
+| **NiWo framework** | NiWo-Intra, NiWo-Inter and NiWo-Ensem weighting with budget allocation |
+| **Evaluation** | 7 ML classifiers and transformer classifiers; AUC, F1, Kappa, balanced accuracy, MCC |
+| **Explainability** | SHAP interpretability audits |
+| **Suggestion system** | Risk stratification, rule-based suggestions and LLM-generated advice |
+| **Web app** | PCOSense: FastAPI, scikit-learn, Docker, pytest |
 
 </div>
 
 <div align="center">
-  <a href="https://github.com/sifat2200/estatepilot-ai">
-    <img src="https://img.shields.io/badge/View%20Project-000000?style=for-the-badge&logo=github&logoColor=white" alt="View EstatePilot AI on GitHub" />
-  </a>
-  <a href="https://github.com/sifat2200/estatepilot-ai/tree/main/docs">
-    <img src="https://img.shields.io/badge/Documentation-2962FF?style=for-the-badge&logo=gitbook&logoColor=white" alt="EstatePilot AI documentation" />
-  </a>
-</div>
-
----
-
-## Other Projects
-
-<div align="center">
-  <a href="https://github.com/sifat2200/Med_Help_Chatbot">
-    <img src="profile/pin-med_help_chatbot.svg" alt="MedHelp — educational medical Q&A chatbot using RAG with Llama 2, LangChain and Pinecone" />
-  </a>
-  <a href="https://github.com/sifat2200/khala-lagbe">
-    <img src="profile/pin-khala-lagbe.svg" alt="Khala Lagbe — platform to book verified house helpers in Bangladesh" />
+  <a href="https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System">
+    <img src="https://raw.githubusercontent.com/sifat2200/PCOS-Detection-and-Suggestion-System/main/results/figures/project_architecture.png" width="760" alt="PCOS Detection and Suggestion System architecture: dataset, preprocessing, class-imbalance analysis, NLP encoders, NiWo framework, LLMs, evaluation and suggestion system" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System">
-    <img src="profile/pin-pcos-detection-and-suggestion-system.svg" alt="PCOS Detection and Suggestion System — interpretable ML research project" />
+    <img src="https://img.shields.io/badge/View%20Research-000000?style=for-the-badge&logo=github&logoColor=white" alt="View the PCOS research repository" />
   </a>
   <a href="https://github.com/sifat2200/PCOSense">
-    <img src="profile/pin-pcosense.svg" alt="PCOSense — FastAPI and scikit-learn screening demo" />
+    <img src="https://img.shields.io/badge/PCOSense%20Web%20App-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="View the PCOSense web app" />
+  </a>
+  <a href="https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System/blob/main/docs/Group-7%20CSE445.4%20final%20report.pdf">
+    <img src="https://img.shields.io/badge/Final%20Report-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Read the final project report (PDF)" />
+  </a>
+</div>
+
+<sub>Academic research project, not a medical device. Results are reported honestly in the repository, including the limits caused by class imbalance.</sub>
+
+---
+
+## Featured Product — EstatePilot AI
+
+**[EstatePilot AI](https://github.com/sifat2200/estatepilot-ai)** is an **AI sales assistant and multi-tenant CRM for real-estate companies in Bangladesh**. It answers customers on the website, WhatsApp and Messenger in **Bangla, English or a mix of both**, recommends only verified listings, and answers from the company's own documents with sources (RAG with pgvector).
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Postgres_+_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL with pgvector" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions CI" />
+</p>
+
+---
+
+## Projects
+
+<div align="center">
+  <a href="https://github.com/sifat2200/PCOS-Detection-and-Suggestion-System">
+    <img src="profile/pin-pcos-detection-and-suggestion-system.svg" alt="PCOS Detection and Suggestion System — NiWo augmentation research" />
+  </a>
+  <a href="https://github.com/sifat2200/PCOSense">
+    <img src="profile/pin-pcosense.svg" alt="PCOSense — PCOS screening web app with FastAPI and scikit-learn" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/sifat2200/adaptive-city-routing">
-    <img src="profile/pin-adaptive-city-routing.svg" alt="Adaptive City Routing — C++17 route planner using Dijkstra's algorithm" />
-  </a>
   <a href="https://github.com/sifat2200/estatepilot-ai">
     <img src="profile/pin-estatepilot-ai.svg" alt="EstatePilot AI — AI sales assistant and CRM for real estate" />
+  </a>
+  <a href="https://github.com/sifat2200/Med_Help_Chatbot">
+    <img src="profile/pin-med_help_chatbot.svg" alt="MedHelp — educational medical Q&A chatbot using RAG" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/sifat2200/khala-lagbe">
+    <img src="profile/pin-khala-lagbe.svg" alt="Khala Lagbe — platform to book verified house helpers in Bangladesh" />
+  </a>
+  <a href="https://github.com/sifat2200/adaptive-city-routing">
+    <img src="profile/pin-adaptive-city-routing.svg" alt="Adaptive City Routing — C++17 route planner using Dijkstra's algorithm" />
   </a>
 </div>
 
